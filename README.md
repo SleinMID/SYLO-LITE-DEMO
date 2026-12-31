@@ -6,6 +6,14 @@
 
 Pour satisfaire le Roi du Sacrifice, une arène infinie a été construite dans un silo. Tu y entres avec 15 armes. Après chaque salle, tu en sacrifies une pour ouvrir la porte. Au bout, le Roi t'attend.
 
+![Un combat contre le Civil Corrompu](images/combat.png)
+
+![La roue des armes, avec leur efficacité contre l'ennemi](images/roue_des_armes.png)
+
+![L'autel, où tu choisis l'arme à sacrifier](images/autel.png)
+
+*Ces captures viennent de la version complète. Les graphismes de la démo sont réduits.*
+
 ![Des ennemis de SYLO](images/ennemis.png)
 
 ## Télécharger et jouer
@@ -73,6 +81,8 @@ L'utilisation de la démo est soumise à la [licence](LICENCE.txt).
 **Sacrifice Yourself, Lost Origins.** A dark, bloody medieval roguelite FPS in pixel art.
 
 To satisfy the King of Sacrifice, an endless arena was built inside a silo. You enter with 15 weapons. After each room, you sacrifice one to open the door. At the end, the King awaits.
+
+*The screenshots above come from the full version. The demo has reduced graphics.*
 
 ## Download and play
 
