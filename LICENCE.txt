@@ -1,0 +1,40 @@
+SYLO LITE DEMO : LICENCE D'UTILISATION
+
+Copyright (c) 2026-2027, l'auteur de SYLO. Tous droits réservés.
+
+Tu peux :
+- télécharger la LITE DEMO et y jouer gratuitement ;
+- filmer ta partie, la diffuser et publier des captures d'écran, y compris
+  sur une chaîne qui gagne de l'argent.
+
+Tu ne peux pas, sans accord écrit de l'auteur :
+- vendre la démo, ou la remettre en ligne ailleurs : partage plutôt le lien
+  de cette page ;
+- modifier la démo ou contourner sa limite ;
+- extraire ou réutiliser ses images, ses sons, sa police ou son code.
+
+Unity et les autres composants tiers restent soumis à leurs propres licences.
+
+La démo est fournie telle quelle, sans garantie. Dans les limites permises
+par la loi, l'auteur n'est pas responsable des dommages liés à son usage.
+
+------------------------------------------------------------------------
+
+SYLO LITE DEMO: LICENCE
+
+Copyright (c) 2026-2027, the author of SYLO. All rights reserved.
+
+You may:
+- download the LITE DEMO and play it for free;
+- record, stream and share footage and screenshots, including on
+  monetised channels.
+
+You may not, without the author's written permission:
+- sell the demo or upload it elsewhere: please share this page instead;
+- modify the demo or bypass its limit;
+- extract or reuse its images, sounds, font or code.
+
+Unity and other third-party components remain under their own licences.
+
+The demo is provided as is, without warranty. To the extent allowed by law,
+the author is not liable for damage arising from its use.
