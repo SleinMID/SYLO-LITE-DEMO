@@ -21,7 +21,7 @@ Pour satisfaire le Roi du Sacrifice, une arène infinie a été construite dans 
 1. Sur cette page GitHub, à droite, clique sur **Releases**.
 2. Sous **Assets**, clique sur `SYLO_LITE_DEMO_v1.0.0_Windows.zip`. Ne prends pas « Source code » : ces fichiers ne contiennent pas le jeu.
 3. Dans ton dossier Téléchargements, fais un clic droit sur le fichier, puis **Extraire tout**, puis **Extraire**.
-4. Ouvre le dossier extrait et double-clique sur `SYLO_LITE_DEMO.exe`.
+4. Ouvre le dossier extrait, puis le dossier `SYLO_LITE_DEMO`, et double-clique sur `SYLO_LITE_DEMO.exe`.
 
 Windows peut afficher « Windows a protégé votre ordinateur », car le jeu n'a pas de signature payante. Si tu as bien téléchargé le fichier depuis cette page, clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 
@@ -89,7 +89,7 @@ To satisfy the King of Sacrifice, an endless arena was built inside a silo. You 
 1. On this GitHub page, click **Releases** on the right.
 2. Under **Assets**, click `SYLO_LITE_DEMO_v1.0.0_Windows.zip`. Skip "Source code": those files do not contain the game.
 3. In your Downloads folder, right-click the file, then **Extract All**, then **Extract**.
-4. Open the extracted folder and double-click `SYLO_LITE_DEMO.exe`.
+4. Open the extracted folder, then the `SYLO_LITE_DEMO` folder, and double-click `SYLO_LITE_DEMO.exe`.
 
 Windows may show "Windows protected your PC" because the game has no paid signature. If you downloaded the file from this page, click **More info**, then **Run anyway**.
 
